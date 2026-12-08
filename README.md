@@ -3,7 +3,7 @@
 This is the official impelmentation of the paper "Comparative Analysis of CNNs and Vision Transformers for Age Estimation"
 (https://www.researchgate.net/publication/395164166_Comparative_Analysis_of_CNNs_and_Vision_Transformers_for_Age_Estimation)
 
-
+![Architecture Pipeline](Pipeline_Journadas_Automatica.png)
 
 ## Installation 
 
